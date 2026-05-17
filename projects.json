@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ai-emoji-music-recommender",
+    "title": "AI Emoji Music Recommender",
+    "description": "AI-powered music recommendation system using emoji emotion analysis and modern UI.",
+    "tech": ["React.js","AI APIs","TensorFlow.js","JavaScript"],
+    "images": [
+      "../ASSETS/AI1.png",
+      "../ASSETS/AI2.png",
+      "../ASSETS/AI3.png",
+      "../ASSETS/AI4.png"
+    ]
+  },
+  {
+    "id": "news-reader-apk",
+    "title": "News Reader APK",
+    "description": "Flutter and Dart based news reader mobile app with category-wise browsing and modern UI.",
+    "tech": ["Flutter","Dart"],
+    "images": [
+      "../ASSETS/b0.jpg",
+      "../ASSETS/b1.jpg",
+      "../ASSETS/b2.jpg",
+      "../ASSETS/b3.jpg",
+      "../ASSETS/b4.jpg",
+      "../ASSETS/b5.jpg",
+      "../ASSETS/b6.jpg",
+      "../ASSETS/b7.jpg",
+      "../ASSETS/b8.jpg",
+      "../ASSETS/b9.jpg",
+      "../ASSETS/b10.jpg",
+      "../ASSETS/b11.jpg"
+    ]
+  },
+  {
+    "id": "frontend-website",
+    "title": "Frontend Website Project",
+    "description": "Responsive frontend website with modern animations and creative UI design.",
+    "tech": ["HTML","CSS","JavaScript"],
+    "images": [
+      "../ASSETS/a.png",
+      "../ASSETS/b.png",
+      "../ASSETS/c.png",
+      "../ASSETS/d.png",
+      "../ASSETS/e.png",
+      "../ASSETS/f.png",
+      "../ASSETS/g.png",
+      "../ASSETS/h.png"
+    ]
+  }
+]

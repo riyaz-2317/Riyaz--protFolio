@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shaik Anas Riyaz — Portfolio</title>
+  <meta name="description" content="AI-Assisted Full Stack Developer — Portfolio" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-inner"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+  </div>
+
+  <div id="site" class="site hidden">
+    <header class="topbar glass">
+      <div class="brand">Shaik Anas Riyaz</div>
+      <nav class="nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="burger" class="burger">☰</button>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <canvas id="particles" class="bg-canvas" aria-hidden="true"></canvas>
+        <div id="cursor" class="cursor" aria-hidden="true"></div>
+        <div class="hero-inner container">
+          <h1>Hi, I’m <span class="accent">Shaik Anas Riyaz</span></h1>
+          <h2>AI-Assisted Full Stack Developer</h2>
+          <p class="sub">Building Modern Digital Experiences with Creativity &amp; AI</p>          <div class="hero-avatar">
+            <div class="avatar-glow"></div>
+            <img src="../ASSETS/image.png" alt="Shaik Anas Riyaz" />
+            <div class="avatar-name">Shaik Anas Riyaz</div>
+          </div>          <div id="typing" class="typing"></div>
+          <div class="ctas">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn ghost">Contact Me</a>
+            <a href="mailto:shaikriyaz2005@gmail.com" class="btn outline">Email Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section glass-wrap">
+        <div class="container">
+          <h3>About</h3>
+          <p class="lead">I am a passionate B.Tech student focused on building modern websites, creative UI experiences, and AI-assisted digital products.</p>
+          <div class="stats">
+            <div class="stat card"><div class="num" data-target="3">0</div><div class="label">Projects Built</div></div>
+            <div class="stat card"><div class="num" data-target="10">0</div><div class="label">Technologies Learned</div></div>
+            <div class="stat card"><div class="num">Professional</div><div class="label">UI/UX Focus</div></div>
+            <div class="stat card"><div class="num">Always</div><div class="label">Continuous Learning</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h3>Skills</h3>
+          <div id="skillsGrid" class="skills-grid"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h3>Projects</h3>
+          <div id="projectsGrid" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <section id="services" class="section glass-wrap">
+        <div class="container">
+          <h3>Services</h3>
+          <div class="services-grid">
+            <div class="service card">Portfolio Websites</div>
+            <div class="service card">Business Websites</div>
+            <div class="service card">Frontend Development</div>
+            <div class="service card">Modern UI Design</div>
+            <div class="service card">AI-Assisted Web Development</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="goals" class="section">
+        <div class="container">
+          <h3>Goals</h3>
+          <p class="lead">My goal is to become a professional AI-assisted developer focused on building modern, scalable, and visually impressive digital experiences.</p>
+          <div class="timeline">
+            <div class="tl-item"><div class="year">2026</div><div class="txt">AI-assisted applications</div></div>
+            <div class="tl-item"><div class="year">2027</div><div class="txt">Advanced immersive UIs</div></div>
+            <div class="tl-item"><div class="year">2028</div><div class="txt">Scale products &amp; teams</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section glass-wrap">
+        <div class="container">
+          <h3>Contact Me</h3>
+          <p class="lead">Have a project in mind? Let's work together to bring your ideas to life.</p>
+          
+          <!-- Contact Form -->
+          <form id="contactForm" class="contact-form card">
+            <div class="form-group">
+              <input 
+                type="text" 
+                id="user_name" 
+                name="user_name"
+                placeholder="Your Name" 
+                required 
+                class="form-input"
+              />
+            </div>
+            
+            <div class="form-group">
+              <input 
+                type="email" 
+                id="user_email" 
+                name="user_email"
+                placeholder="Your Email" 
+                required 
+                class="form-input"
+              />
+            </div>
+            
+            <div class="form-group">
+              <textarea 
+                id="message" 
+                name="message"
+                placeholder="Your Message" 
+                rows="6" 
+                required 
+                class="form-input"
+              ></textarea>
+            </div>
+            
+            <button type="submit" class="btn primary submit-btn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loader" style="display:none;">
+                <span class="loader-spin"></span>
+              </span>
+            </button>
+          </form>
+
+          <!-- Success Message -->
+          <div id="successMessage" class="success-message" style="display:none;">
+            <div class="success-icon">✓</div>
+            <div class="success-text">Message sent successfully! I'll get back to you soon.</div>
+          </div>
+
+          <!-- Error Message -->
+          <div id="errorMessage" class="error-message" style="display:none;">
+            <div class="error-icon">✕</div>
+            <div class="error-text" id="errorText">Failed to send message. Please try again.</div>
+          </div>
+          
+          <!-- Contact Links -->
+          <div class="contact-links">
+            <a href="mailto:shaikriyaz2005@gmail.com" class="contact-link">📧 Gmail</a>
+            <a href="#" class="contact-link">💬 WhatsApp</a>
+            <a href="#" class="contact-link">🐙 GitHub</a>
+            <a href="#" class="contact-link">💼 LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container foot-inner">
+        <div>© <span id="year"></span> Shaik Anas Riyaz</div>
+        <div class="socials"><a href="mailto:shaikriyaz2005@gmail.com">Gmail</a> <a href="#">GitHub</a> <a href="#">LinkedIn</a></div>
+      </div>
+      <button id="backToTop" class="back-top">↑</button>
+    </footer>
+  </div>
+
+  <!-- EmailJS CDN v4 - Latest version -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
